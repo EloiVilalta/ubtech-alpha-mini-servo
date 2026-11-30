@@ -1,0 +1,16 @@
+# local toolchain downloaded by tools/setup.sh
+tools/arduino-cli/
+tools/arduino-data/
+tools/arduino-user/
+tools/downloads/
+tools/esptool/
+tools/gh/
+tools/setup.log
+
+# build output
+firmware/build/
+firmware/build_tiny/
+
+__pycache__/
+*.pyc
+backup/

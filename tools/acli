@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# arduino-cli wrapper that keeps all Arduino data inside ubtech-servo-lab/tools.
+TOOLS="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export ARDUINO_DIRECTORIES_DATA="$TOOLS/arduino-data"
+export ARDUINO_DIRECTORIES_DOWNLOADS="$TOOLS/arduino-data/staging"
+export ARDUINO_DIRECTORIES_USER="$TOOLS/arduino-user"
+export ARDUINO_BOARD_MANAGER_ADDITIONAL_URLS="https://arduino.esp8266.com/stable/package_esp8266com_index.json"
+export ARDUINO_UPDATER_ENABLE_NOTIFICATION=false
+exec "$TOOLS/arduino-cli/arduino-cli" "$@"
